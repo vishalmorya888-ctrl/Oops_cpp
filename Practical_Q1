@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+class Number {
+    int x;
+public:
+    Number(int a) {
+        x = a;
+    }
+    operator int() {
+        return x;
+    }
+    void display() {
+        cout << x << endl;
+    }
+};
+int main() {
+    Number n = 10;
+    cout << "Basic to Class: ";
+    n.display();
+    int a = n;
+    cout << "Class to Basic: " << a << endl;
+    return 0;
+}
