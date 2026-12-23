@@ -1,0 +1,21 @@
+#include <bits/stdc++.h>
+using namespace std;
+class Animal {
+public:
+    virtual void show() {
+        cout << "Parent Animal class" << endl;
+    }
+};
+class Dog : public Animal {
+public:
+    void show() override {
+        cout << "Dog barks" << endl;
+    }
+};
+int main() {
+    Animal a;
+    Dog d;
+    a.show();
+    d.show();
+    return 0;
+}
